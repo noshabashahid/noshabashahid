@@ -7,10 +7,10 @@
 
 ## 🚀 Skills
 
-**Languages:** C / C++ · Java · JavaScript
+**Languages:** C / C++ · Java · JavaScript . Python 
 **Web:** HTML5 · CSS3 · React.js · Node.js · Express.js · Bootstrap
-**Databases:** MySQL · MongoDB
-**Other:** JWT Authentication · REST APIs · Git & GitHub
+**Databases:** MySQL · MongoDB 
+**Other:** JWT Authentication · REST APIs · Git & GitHub . Docker . Kali linux
 
 ---
 
